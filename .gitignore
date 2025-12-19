@@ -1,0 +1,57 @@
+# 通用
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# 依赖目录
+node_modules/
+vendor/
+venv/
+env/
+.env
+
+# 构建输出
+dist/
+build/
+out/
+target/
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+*.class
+*.o
+*.so
+*.dll
+*.exe
+
+# 测试覆盖率
+coverage/
+.coverage
+*.cover
+.pytest_cache/
+.nyc_output/
+
+# 包管理器
+package-lock.json
+yarn.lock
+Pipfile.lock
+Gemfile.lock
+composer.lock
+
+# 临时文件
+*.bak
+*.backup
+*.cache
